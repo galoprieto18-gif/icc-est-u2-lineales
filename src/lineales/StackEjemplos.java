@@ -18,32 +18,46 @@ public class StackEjemplos {
     
     private void runEjemplo4() {
        
-        System.out.println("E4\n -> Validador");
-        //(a + b ) -> TRUE
+        System.out.println("\nE4-> Validador");
+        //(a + b ) -> TRUE5|
         //(a + b} - > FALSE 
         //[a + b) - > FALSE 
         //{(a) + (a + b)} -> TRUE
         //{(a) + (a + b)] -> TRUE
         //{[a] + {a + b}) -> TRUE
         //([a + {a + b}]) -> FALSE
-        
-        String c = "(()[]";
+        String l = "(()[])";
         Stack<Character> s = new Stack<>();
-        for (char l : c.toCharArray()) {
-            if (l == '(' || l == '[' || l == '{') {
-                s.push(l);
-            }
 
-            if (l == ')' || l == ']' || l == '}') {
-                if (s.isEmpty() || s.pop() != l) {
+        for (char c : l.toCharArray()) {
+
+            if (c == '(' || c == '[' || c == '{') 
+                s.push(c);
+            
+            if (c == ')' || c == ']' || c == '}') {
+                
+                char u = s.pop();
+                if ((u == '(' && c == ')') || (u == '[' && c == ']') || (u == '{' && c == '}')) {
+                    continue;
+                } else {
                     System.out.println("FALSE");
                     return;
                 }
             }
-            
         }
-        System.out.println(s.isEmpty() ? "TRUE" : "FALSE");
+            
+        if(s.isEmpty()) {
+
+        //Si la pila está vacia, todos los símbolos se cerraron.
+        System.out.println("TRUE");
+
+        }else {
+            
+        //La pila no está vacía, algunos simbolos faltaron de cerrarse.
+        System.out.println("FALSE");
+        }
     }
+
 
 
 
