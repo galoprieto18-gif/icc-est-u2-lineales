@@ -2,7 +2,7 @@ package stacks;
 
 import java.util.Stack;
 
-import Models.Persona;
+import models.Persona;
 
 public class StacksEjemplos {
     
