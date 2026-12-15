@@ -6,6 +6,7 @@ import java.util.Deque;
 public class StackDemo2 {
 
         
+    
      public void run() {
         
         System.out.println("\n=== Demo 2: Inversión de palabras ===");
