@@ -1,13 +1,13 @@
-package lineales;
+package stacks;
 
 import java.util.Stack;
 
-import Models.Persona;
+import models.Persona;
 
-public class StackEjemplos {
+public class StacksEjemplos {
     
 
-    public StackEjemplos() {
+    public StacksEjemplos() {
         runEjemplo1();
         runEjemplo2();
         runEjemplo3();
