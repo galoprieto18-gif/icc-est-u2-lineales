@@ -1,8 +1,16 @@
+import stacks.StacksEjemplos;
 import stacks.demos.StacksDemos;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        new StacksDemos();
+        
+        StacksEjemplos stack = new StacksEjemplos();
+        StacksDemos stacksDemos = new StacksDemos();
+        
+
+        
     }
 }
+
+   
 
