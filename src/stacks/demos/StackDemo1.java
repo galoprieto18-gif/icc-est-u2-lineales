@@ -1,21 +1,19 @@
 package stacks.demos;
-    
-         
+
 import java.util.ArrayDeque;
 import java.util.Deque;
-         
-public class StackDemo1 {
-    
-    public void run() {
 
-         System.out.println("\n---- Demo 1: Validación de delimitadores -----");
+public class StackDemo1 {
+
+    public void run(){
+    System.out.println("\n---- Demo 1: Validación de delimitadores -----");
          
         String[] l = {"([])", "([)]", "", "(", ")", "a{b[c]}"};
         boolean[] validar = {true, false, true, false, false, true};
 
         for (int i = 0; i < l.length; i++) {
 
-            
+
             boolean result = balanced(l[i]);
             check(result == validar[i]);
 
@@ -27,18 +25,18 @@ public class StackDemo1 {
     private static boolean balanced(String text) {
 
         Deque<Character> stack = new ArrayDeque<>();
-        String abierto = "([{";
-        String cerrado = ")]}";
+        String Sabierto = "([{";
+        String Scerrado = ")]}";
 
         for (char c : text.toCharArray()) {
 
-            if (abierto.indexOf(c) >= 0) {
+            if (Sabierto.indexOf(c) >= 0) {
                 stack.push(c);
 
-            } else if (cerrado.indexOf(c) >= 0) {
-                int kind = cerrado.indexOf(c);
+            } else if (Scerrado.indexOf(c) >= 0) {
+                int kind = Scerrado.indexOf(c);
 
-                if (stack.isEmpty() || stack.pop() != abierto.charAt(kind)) {
+                if (stack.isEmpty() || stack.pop() != Sabierto.charAt(kind)) {
                     return false;
                 }
             }
