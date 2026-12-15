@@ -1,13 +1,13 @@
-package lineales;
+package stacks;
 
 import java.util.Stack;
 
 import models.Persona;
 
-public class StackEjemplos {
+public class StacksEjemplos {
     
 
-    public StackEjemplos() {
+    public StacksEjemplos() {
         runEjemplo1();
         runEjemplo2();
         runEjemplo3();
@@ -15,7 +15,6 @@ public class StackEjemplos {
 
     }
 
-    
     private void runEjemplo4() {
        
         System.out.println("\nE4-> Validador");
