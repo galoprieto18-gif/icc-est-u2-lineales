@@ -13,6 +13,7 @@ public class StackDemo1 {
 
         for (int i = 0; i < l.length; i++) {
 
+        
 
             boolean result = balanced(l[i]);
             check(result == validar[i]);
