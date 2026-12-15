@@ -1,10 +1,10 @@
-import stacks.StackEjemplos;
+import stacks.StacksEjemplos;
 import stacks.demos.StacksDemos;
 
 public class App {
     public static void main(String[] args) throws Exception {
        
-        StackEjemplos stack = new StackEjemplos();
+        StacksEjemplos stack = new StacksEjemplos();
 
         StacksDemos stacks = new StacksDemos();
         // System.out.println(stack);
