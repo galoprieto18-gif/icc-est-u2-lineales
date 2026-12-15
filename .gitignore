@@ -1,0 +1,20 @@
+# Salida de compilación de Java
+bin/
+out/
+build/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Temporales y logs
+*.log
+*.tmp
