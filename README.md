@@ -2,8 +2,7 @@
 
 **Nombre:** Galo Patricio Prieto Tapia  
 **Carrera:** Ingeniería en Ciencias de la Computación  
-**Universidad:** Universidad Politécnica Salesiana (UPS) — Sede Cuenca  
-**Repositorio:** `icc-est-u2-lineales`
+**Universidad:** Universidad Politécnica Salesiana  
 
 ---
 
